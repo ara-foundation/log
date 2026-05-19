@@ -1,4 +1,4 @@
-module github.com/ahmetson/log-lib
+module github.com/sds-framework/log-lib
 
 go 1.19
 
