@@ -1,4 +1,4 @@
-# log-lib
+# log
 
 A small Go logging wrapper built on [charmbracelet/log](https://github.com/charmbracelet/log) with **colorful terminal output** and **nested child loggers** so each package or subsystem in your service gets its own prefix in the log line.
 
@@ -12,7 +12,7 @@ A small Go logging wrapper built on [charmbracelet/log](https://github.com/charm
 ## Installation
 
 ```bash
-go get github.com/noPerfection/log-lib
+go get github.com/noPerfection/log
 ```
 
 Requires Go 1.19+.
@@ -23,7 +23,7 @@ Requires Go 1.19+.
 package main
 
 import (
-	log "github.com/noPerfection/log-lib"
+	log "github.com/noPerfection/log"
 )
 
 func main() {

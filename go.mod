@@ -1,4 +1,4 @@
-module github.com/noPerfection/log-lib
+module github.com/noPerfection/log
 
 go 1.19
 
