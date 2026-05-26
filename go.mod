@@ -1,4 +1,4 @@
-module github.com/sds-framework/log-lib
+module github.com/noPerfection/log-lib
 
 go 1.19
 

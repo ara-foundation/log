@@ -12,7 +12,7 @@ A small Go logging wrapper built on [charmbracelet/log](https://github.com/charm
 ## Installation
 
 ```bash
-go get github.com/sds-framework/log-lib
+go get github.com/noPerfection/log-lib
 ```
 
 Requires Go 1.19+.
@@ -23,7 +23,7 @@ Requires Go 1.19+.
 package main
 
 import (
-	log "github.com/sds-framework/log-lib"
+	log "github.com/noPerfection/log-lib"
 )
 
 func main() {
