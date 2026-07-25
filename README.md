@@ -1,6 +1,8 @@
 # log
 
-A small Go logging wrapper built on [charmbracelet/log](https://github.com/charmbracelet/log) with **colorful terminal output** and **nested child loggers** so each package or subsystem in your service gets its own prefix in the log line.
+A small Go logging wrapper built on [charmbracelet/log](https://github.com/charmbracelet/log) with **colorful terminal output** and **nested child loggers.**
+
+> License? **Public Domain**
 
 ## Features
 
@@ -73,14 +75,16 @@ cache := parent.Child("redis", "cluster", "primary")
 
 ### Logging methods
 
-| Method | Description |
-|--------|-------------|
-| `Info(title string, kv ...interface{})` | Informational message |
-| `Warn(title string, kv ...interface{})` | Warning |
-| `Error(title string, kv ...interface{})` | Error |
-| `Fatal(title string, kv ...interface{})` | Error, then `os.Exit(1)` |
-| `Write([]byte) (int, error)` | Implements `io.Writer`; logs at Info level |
-| `Prefix() string` | Current prefix string |
+
+| Method                                   | Description                                |
+| ---------------------------------------- | ------------------------------------------ |
+| `Info(title string, kv ...interface{})`  | Informational message                      |
+| `Warn(title string, kv ...interface{})`  | Warning                                    |
+| `Error(title string, kv ...interface{})` | Error                                      |
+| `Fatal(title string, kv ...interface{})` | Error, then `os.Exit(1)`                   |
+| `Write([]byte) (int, error)`             | Implements `io.Writer`; logs at Info level |
+| `Prefix() string`                        | Current prefix string                      |
+
 
 Package-level `log.Fatal` delegates to the underlying charmbracelet logger.
 
