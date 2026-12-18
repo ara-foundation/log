@@ -1,6 +1,6 @@
 module github.com/noPerfection/log
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/charmbracelet/lipgloss v0.8.0
@@ -23,5 +23,6 @@ require (
 
 require (
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
-	golang.org/x/sys v0.12.0 // indirect
+	github.com/stretchr/testify v1.11.1 // indirect
+	golang.org/x/sys v0.46.0 // indirect
 )
