@@ -2,8 +2,6 @@
 
 A small Go logging wrapper built on [charmbracelet/log](https://github.com/charmbracelet/log) with **colorful terminal output** and **nested child loggers.**
 
-> License? **Public Domain**
-
 ## Features
 
 - **Pastel colors** — each root logger gets a randomly generated two-color style (prefix + separator) via [lipgloss](https://github.com/charmbracelet/lipgloss) and [gamut](https://github.com/muesli/gamut).
@@ -14,7 +12,7 @@ A small Go logging wrapper built on [charmbracelet/log](https://github.com/charm
 ## Installation
 
 ```bash
-go get github.com/noPerfection/log
+go get github.com/ara-foundation/log
 ```
 
 Requires Go 1.19+.
@@ -25,7 +23,7 @@ Requires Go 1.19+.
 package main
 
 import (
-	log "github.com/noPerfection/log"
+	log "github.com/ara-foundation/log"
 )
 
 func main() {

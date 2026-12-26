@@ -1,4 +1,4 @@
-module github.com/noPerfection/log
+module github.com/ara-foundation/log
 
 go 1.25.0
 
